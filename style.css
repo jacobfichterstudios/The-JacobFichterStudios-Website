@@ -1,0 +1,44 @@
+/* style.css */
+
+/* Apply Fredoka One to the entire site */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  background-color: #f0fff0; /* optional frog-friendly background */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Global styles first */
+body {
+  font-family: 'Fredoka One', sans-serif;
+  background-color: #f0fff0;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Then specific sections */
+header {
+  background-color: #a8e6cf;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #1b5e20;
+}
+
+.tagline {
+  font-style: italic;
+  color: #388e3c;
+}
